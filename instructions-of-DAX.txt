@@ -1,0 +1,105 @@
+
+====== New Column DAX ========
+
+
+1. TotalRevenue = 'SalesData'[Quantity] * 'SalesData'[SalesAmount]
+
+2. NetProfit = 'SalesData'[SalesAmount] - 'SalesData'[Cost]
+
+3. DiscountRate = DIVIDE('SalesData'[Discount], 'SalesData'[SalesAmount], 0)
+
+4. IsHighValueOrder = IF('SalesData'[SalesAmount] > 1000, "High", "Low")
+
+5. OrderMonth = FORMAT('SalesData'[OrderDate], "MMMM")
+
+6. ProfitMargin = DIVIDE('SalesData'[Profit], 'SalesData'[SalesAmount], 0)
+
+7. IsLateDelivery = IF('SalesData'[DeliveryTimeDays] > 5, TRUE(), FALSE())
+
+8. Year = YEAR('SalesData'[OrderDate])
+
+9. OrderQuarter = "Q" & FORMAT('SalesData'[OrderDate], "Q")
+
+10. CustomerTier = SWITCH(TRUE(),
+   'SalesData'[SalesAmount] > 2000, "Gold",
+   'SalesData'[SalesAmount] > 1000, "Silver",
+   "Bronze")
+
+
+
+
+
+=======New Measure DAX================
+11. Total Sales = SUM('SalesData'[SalesAmount])
+
+12. Total Profit = SUM('SalesData'[Profit])
+
+13. Average Discount = AVERAGE('SalesData'[Discount])
+
+14. Profit % = DIVIDE([Total Profit], [Total Sales], 0)
+
+15. Unique Customers = DISTINCTCOUNT('SalesData'[CustomerID])
+
+16. Average Order Value = AVERAGE('SalesData'[SalesAmount])
+
+17. Total Orders = COUNTROWS('SalesData')
+
+18. High Value Orders = CALCULATE(COUNTROWS('SalesData'), 'SalesData'[SalesAmount] > 1000)
+
+19. Return Rate = DIVIDE(CALCULATE(COUNTROWS('SalesData'), 'SalesData'[ReturnRequested] = TRUE), [Total Orders], 0)
+
+20. Online Sales % = 
+DIVIDE(
+    CALCULATE([Total Sales], 'SalesData'[SalesChannel] = "Online"),
+    [Total Sales]
+)
+
+
+========Quick Measure DAX================
+21. Running Total Sales = 
+CALCULATE(
+    [Total Sales],
+    FILTER(
+        ALLSELECTED('SalesData'[OrderDate]),
+        'SalesData'[OrderDate] <= MAX('SalesData'[OrderDate])
+    )
+)
+
+22. Year Over Year Sales Growth % =
+VAR CurrentYear = YEAR(MAX('SalesData'[OrderDate]))
+VAR LastYear = CurrentYear - 1
+RETURN
+DIVIDE(
+    CALCULATE([Total Sales], YEAR('SalesData'[OrderDate]) = CurrentYear)
+    -
+    CALCULATE([Total Sales], YEAR('SalesData'[OrderDate]) = LastYear),
+    CALCULATE([Total Sales], YEAR('SalesData'[OrderDate]) = LastYear),
+    0
+)
+
+23. Sales Ranking by Product = RANKX(ALL('SalesData'[ProductName]), [Total Sales], , DESC)
+
+24. % Profit Contribution =
+DIVIDE([Total Profit], CALCULATE([Total Profit], ALL('SalesData'[ProductCategory])))
+
+25. Avg Delivery Time = AVERAGE('SalesData'[DeliveryTimeDays])
+
+
+=========New Table DAX================
+
+
+26. ReturnedOrders =
+FILTER('SalesData', 'SalesData'[ReturnRequested] = TRUE)
+
+27. TopCustomers =
+TOPN(10, SUMMARIZE('SalesData', 'SalesData'[CustomerName], "TotalSales", [Total Sales]), [Total Sales], DESC)
+
+28. SalesByRegion =
+SUMMARIZE('SalesData', 'SalesData'[Region], "Sales", [Total Sales], "Profit", [Total Profit])
+
+29. OrdersPerMonth =
+SUMMARIZE('SalesData', 'SalesData'[OrderMonth], "OrderCount", COUNT('SalesData'[OrderID]))
+
+30. DelayedDeliveries =
+FILTER('SalesData', 'SalesData'[DeliveryStatus] = "Delayed")
+

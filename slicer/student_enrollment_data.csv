@@ -1,0 +1,36 @@
+Student_ID,Subject,Month,Enrollment_Count
+S001,C++,Apr,1
+S002,Python,Aug,5
+S003,Python,Jun,1
+S004,Java,Apr,1
+S005,Java,Feb,5
+S006,C++,Feb,5
+S007,Power BI,Mar,3
+S008,C++,May,5
+S009,C++,Aug,4
+S010,C++,Jun,3
+S011,Power BI,Aug,3
+S012,Java,Jan,4
+S013,Java,May,1
+S014,Java,Jun,1
+S015,C,May,2
+S016,Power BI,Mar,2
+S017,C++,Jan,4
+S018,C,Aug,2
+S019,Python,Jan,4
+S020,Python,Jul,2
+S021,C++,Mar,3
+S022,Python,Jul,1
+S023,Java,Aug,2
+S024,Python,Apr,4
+S025,Python,Mar,5
+S026,Power BI,Apr,4
+S027,Power BI,May,2
+S028,Java,Jul,5
+S029,C++,Jan,5
+S030,Python,Mar,1
+S031,C,May,5
+S032,Power BI,Feb,3
+S033,Java,Apr,3
+S034,C++,Jun,4
+S035,Power BI,Jan,2

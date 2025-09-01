@@ -1,0 +1,18 @@
+OrderID,OrderDateTime,DayOfWeek,TimeCategory,HourOfDay,PizzaName,Category,Size,Quantity,Price,Month
+1001,01-05-2025 11:30,Monday,Morning,11,The First Chicken Pizza,Chicken,Large,1,12.99,May
+1002,01-05-2025 14:15,Monday,Afternoon,14,The California Chicken Pizza,Chicken,Medium,2,10.5,May
+1003,01-05-2025 20:45,Monday,night,20,The Bellevue Chicken Pizza,Chicken,Small,1,8.99,May
+1004,02-05-2025 20:45,Tuesday,night,21,The Vegetables  Pizza,,Small,1,20,May
+1005,03-05-2025 20:45,Wednesday,Afternoon,16,The Yellow Onion,,Medium,4,15,May
+1006,04-05-2025 20:45,Thursday,night,14,The Queen Olive,,Large,5,22,May
+1007,05-05-2025 20:45,Friday,Morning,19,The Vegetables  Pizza,,Large,6,20,May
+1008,06-05-2025 20:45,Saturday,Afternoon,9,The Vegetables  Pizza,,Medium,3,20,May
+1009,01-06-2025 00:00,Sunday,Morning,11,The Yellow Onion,,Small,2,15,June
+1010,02-06-2025 00:00,Monday,Afternoon,13,The Queen Olive,,Large,1,22,June
+1011,03-06-2025 00:00,Tuesday,Afternoon,22,The Bellevue Chicken Pizza,Chicken,Small,3,8.99,June
+1012,04-06-2025 00:00,Wednesday,night,15,The Vegetables  Pizza,,Medium,2,20,June
+1013,05-06-2025 00:00,Thursday,Morning,7,The Yellow Onion,,Small,4,15,June
+1014,06-06-2025 00:00,Friday,Afternoon,9,The Bellevue Chicken Pizza,Chicken,Large,2,8.99,June
+1015,07-06-2025 00:00,Saturday,night,12,The Vegetables  Pizza,,Medium,3,20,June
+1016,08-06-2025 00:00,Sunday,night,11,The Bellevue Chicken Pizza,Chicken,Large,5,8.99,June
+1017,09-06-2025 00:00,Monday,Morning,22,The Bellevue Chicken Pizza,Chicken,Medium,4,8.99,June

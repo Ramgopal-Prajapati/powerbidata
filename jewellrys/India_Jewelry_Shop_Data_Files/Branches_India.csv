@@ -1,0 +1,21 @@
+BranchID,BranchName,City,State,Country
+1,Mumbai Branch 1,Mumbai,Maharashtra,India
+2,Mumbai Branch 2,Mumbai,Maharashtra,India
+3,Pune Branch 1,Pune,Maharashtra,India
+4,Pune Branch 2,Pune,Maharashtra,India
+5,Bengaluru Branch 1,Bengaluru,Karnataka,India
+6,Bengaluru Branch 2,Bengaluru,Karnataka,India
+7,Mysuru Branch 1,Mysuru,Karnataka,India
+8,Mysuru Branch 2,Mysuru,Karnataka,India
+9,Chennai Branch 1,Chennai,Tamil Nadu,India
+10,Chennai Branch 2,Chennai,Tamil Nadu,India
+11,Coimbatore Branch 1,Coimbatore,Tamil Nadu,India
+12,Coimbatore Branch 2,Coimbatore,Tamil Nadu,India
+13,New Delhi Branch 1,New Delhi,Delhi,India
+14,New Delhi Branch 2,New Delhi,Delhi,India
+15,Dwarka Branch 1,Dwarka,Delhi,India
+16,Dwarka Branch 2,Dwarka,Delhi,India
+17,Kolkata Branch 1,Kolkata,West Bengal,India
+18,Kolkata Branch 2,Kolkata,West Bengal,India
+19,Howrah Branch 1,Howrah,West Bengal,India
+20,Howrah Branch 2,Howrah,West Bengal,India

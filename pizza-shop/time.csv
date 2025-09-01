@@ -1,0 +1,4 @@
+Date,DayOfWeek,Month,Year,IsWeekend
+01-05-2025,Monday,April,2025,FALSE
+02-05-2025,Tuesday,May,2025,FALSE
+04-06-2025,Sunday,june,2025,TRUE

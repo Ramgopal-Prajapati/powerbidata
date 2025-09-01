@@ -1,0 +1,20 @@
+
+1. Load all 5 CSV files into Power BI: HR_India.csv, Development_India.csv, Items_India.csv, Sales_India.csv, Branches_India.csv.
+2. Establish relationships:
+   - HR.BranchID -> Branches.BranchID
+   - Development.BranchID -> Branches.BranchID
+   - Sales.BranchID -> Branches.BranchID
+   - Sales.ItemID -> Items.ItemID
+3. Visuals:
+   - India Map: Use State and City to show branch distribution.
+   - HR Performance: Bar chart of HRName vs Hires.
+   - HR Target Achievement: Line chart of Hires vs TargetHires by HR.
+   - Monthly HR Hiring: Line chart of Hires over Month.
+   - Item Sales by Month: Line chart of Total Sales per ItemName by month.
+   - Weekly Sales Performance: Matrix or line grouped by week of SaleDate.
+   - Salesman Performance: Bar chart of Salesman vs Total Sales.
+   - Branch Sales Performance: TreeMap of BranchName by total sales.
+   - City Wise Branch Comparison: Clustered bar of City vs total sales.
+   - Development Team Performance: Bar chart of DevName vs ProjectsCompleted.
+   - Item Category Sales: Pie chart of Category vs Total Sales.
+4. Use slicers for Month and State to filter views.

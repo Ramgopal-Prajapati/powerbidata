@@ -1,0 +1,3 @@
+PizzaName,Category,SizeOptions,BasePrice
+The First Chicken Pizza,Chicken,"Small,Medium,Large","8.99,10.99,12.99"
+The California Chicken Pizza,Chicken,"Medium,Large","10.50,13.50"

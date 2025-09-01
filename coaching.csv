@@ -1,0 +1,12 @@
+StudentID,StudentName,Age,Gender,CourseID,CourseName,CourseDurationMonths,Fees,FeesPaid,JoinDate,CompletionPercentage,LastTestScore,AttendancePercentage
+1,Rahul Sharma,17,M,101,Mathematics,12,12000,8000,2023-01-15,75,82,89
+2,Priya Patel,16,F,102,Physics,12,12000,12000,2023-02-10,68,78,92
+3,Amit Kumar,18,M,103,Chemistry,10,10000,7000,2023-03-05,82,85,95
+4,Neha Gupta,17,F,101,Mathematics,12,12000,5000,2023-01-20,90,92,98
+5,Vikram Singh,16,M,104,Biology,8,8000,8000,2023-04-12,45,65,76
+6,Anjali Mishra,17,F,105,English,6,6000,3000,2023-05-01,95,88,99
+7,Rajiv Verma,18,M,106,Computer Science,12,15000,10000,2023-02-28,60,72,85
+8,Sunita Yadav,16,F,107,History,6,5000,5000,2023-03-15,30,55,70
+9,Arun Desai,17,M,108,Geography,6,5000,2000,2023-04-05,75,80,88
+10,Meena Choudhary,18,F,109,Economics,8,8000,6000,2023-01-10,85,90,94
+... [continue for 100 students]

@@ -1,0 +1,88 @@
+
+Power BI DAX: Formulas, Functions, Parameters & Meanings
+==========================================================
+
+📘 DAX Column Formulas (1–10)
+----------------------------
+1. TotalRevenue = Quantity * SalesAmount
+   → Multiplies quantity sold by unit price
+
+2. NetProfit = SalesAmount - Cost
+   → Subtracts cost from revenue
+
+3. DiscountRate = DIVIDE(Discount, SalesAmount, 0)
+   → Safely divides discount by sales amount
+
+4. IsHighValueOrder = IF(SalesAmount > 1000, "High", "Low")
+   → Checks if sales amount is high
+
+5. OrderMonth = FORMAT(OrderDate, "MMMM")
+   → Returns full name of the month
+
+6. ProfitMargin = DIVIDE(Profit, SalesAmount, 0)
+   → Shows profit as a percentage of sales
+
+7. IsLateDelivery = IF(DeliveryTimeDays > 5, TRUE(), FALSE())
+   → Marks orders delivered in >5 days
+
+8. Year = YEAR(OrderDate)
+   → Extracts year from date
+
+9. OrderQuarter = "Q" & FORMAT(OrderDate, "Q")
+   → Returns quarter (Q1, Q2...)
+
+10. CustomerTier = SWITCH(TRUE(), ...)
+   → Returns tier based on amount
+
+📘 DAX Measure Formulas (11–20)
+-------------------------------
+11. Total Sales = SUM(SalesAmount)
+12. Total Profit = SUM(Profit)
+13. Average Discount = AVERAGE(Discount)
+14. Profit % = DIVIDE([Total Profit], [Total Sales], 0)
+15. Unique Customers = DISTINCTCOUNT(CustomerID)
+16. Average Order Value = AVERAGE(SalesAmount)
+17. Total Orders = COUNTROWS(table-name)
+18. High Value Orders = CALCULATE(COUNTROWS(table-name), SalesAmount > 1000)
+19. Return Rate = DIVIDE(COUNTROWS(table-name), Total Orders)
+20. Online Sales % = DIVIDE(CALCULATE(Total Sales, sheet1[SalesChannel]="Online"), Total Sales)
+
+📘 DAX Quick Measures (21–25)
+-----------------------------
+21. Running Total Sales = CALCULATE([Total Sales], FILTER(ALLSELECTED(OrderDate), OrderDate <= MAX(OrderDate)))
+22. YoY Growth % = VAR CurrentYear ... (calculates year over year growth)
+23. Sales Ranking = RANKX(ALL(ProductName), [Total Sales])
+24. % Profit Contribution = DIVIDE(Total Profit, ALL(Category))
+25. Avg Delivery Time = AVERAGE(DeliveryTimeDays)
+
+📘 DAX Calculated Tables (26–30)
+-------------------------------
+26. ReturnedOrders = FILTER(SalesData, ReturnRequested = TRUE)
+27. TopCustomers = TOPN(10, SUMMARIZE(SalesData, CustomerName, "TotalSales", [Total Sales]), [Total Sales])
+28. SalesByRegion = SUMMARIZE(SalesData, Region, "Sales", [Total Sales])
+29. OrdersPerMonth = SUMMARIZE(SalesData, OrderMonth, "OrderCount", COUNT(OrderID))
+30. DelayedDeliveries = FILTER(SalesData, DeliveryStatus = "Delayed")
+
+📘 Common DAX Functions
+------------------------
+SUM(column) → Adds values in a column
+AVERAGE(column) → Returns average
+COUNT(column) → Counts values
+COUNTROWS(table) → Counts rows in a table
+DISTINCTCOUNT(column) → Unique count
+DIVIDE(a,b,c) → Safe division (returns c if division fails)
+IF(condition, true_result, false_result) → Conditional logic
+SWITCH(TRUE(), condition1, result1, ..., default) → Multiple conditions
+CALCULATE(expression, filter) → Modifies context
+FILTER(table, condition) → Filters rows
+FORMAT(value, format_string) → Converts value to string
+YEAR(date) → Extracts year from date
+RANKX(table, expression, value, order) → Ranks rows
+TOPN(n, table, order_by_column) → Top N rows
+ALL(column/table) → Removes filters
+ALLSELECTED(column) → Keeps filters from visuals only
+MAX(column) → Returns largest value
+VAR name = expression → Declares variable
+
+----------------------------------------------------------
+Prepared for Power BI learning with real-life retail dataset.
